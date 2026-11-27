@@ -9,12 +9,14 @@ Seçilen saatin **hava durumu** (Open-Meteo) ve varsa **geçmiş trafik** verisi
 
 | Klasör | Ne |
 |---|---|
-| **`sade/`** | **Derste sunulacak sade sürüm**: rota (en iyi + 1 alternatif), tuvalet, gezi (beta). Ayrıntı: `sade/README.md` |
+| **`gitgez/`** | **Nihai sürüm**: ara duraklı rota (Held-Karp), gerçek kalkış saatleri, yürüyüş kuralları, konum, Keşfet (tuvalet/yokuş/gezi), PWA. Ayrıntı: `gitgez/README.md` |
+| `sade/` | Derste sunulacak sade sürüm: rota (en iyi + 1 alternatif), tuvalet, gezi (beta). Ayrıntı: `sade/README.md` |
 | `yokus-gezi/` | Ayrıntılı sürüm: yürüyüş profilleri, yokuş haritası, 6 alternatif, testler ve ölçümler (4 sekme) |
 | `v1-basit/` | İlk sürüm (sadece rota + tuvalet, 1,4 MB veriyle çalışır). Yedek / karşılaştırma için |
-| `yokus-gezi/hazirlik/` | Veri hazırlama betikleri (sokak ağı, eğim, gezi yerleri, **trafik**) |
+| `yokus-gezi/hazirlik/` | Veri hazırlama betikleri (sokak ağı, eğim, gezi yerleri, trafik, **kalkış saatleri**) |
+| `taslak/` | Ekip arkadaşının sürümü (çok duraklı rota + Held-Karp ilk hâli) |
 | `docs/` | PDF rapor (8 algoritma: adımlar, akış şemaları, sözde kod, analiz), karşılaştırma, trafik/hava planı, `SONRAKI_ADIMLAR.md` |
-| `tools/` | `export_app.py`: defterden `app.py` üretir · `build_sade.py`: sade defteri üretir · `patch_hava_trafik.py`: hava/trafik eklemesi (bir kez uygulandı) |
+| `tools/` | `export_app.py`: defterden `app.py` üretir · `build_sade.py`, `build_gitgez.py`: defterleri üretir · `patch_hava_trafik.py`: hava/trafik eklemesi (bir kez uygulandı) |
 | `veri_hazirlama.py` | Ham GTFS (~175 MB) → ağ dosyaları |
 
 ## Çalıştırma (ana uygulama)
