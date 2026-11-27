@@ -2,7 +2,7 @@
 import sys, nbformat
 src, out = sys.argv[1], sys.argv[2]
 nb = nbformat.read(src, as_version=4)
-skip = ("%pip", "def run_tests(", "def dijkstra_naive(", "def pairs_naive(", "G0 = yer_ara(")
+skip = ("%pip", "def run_tests(", "def dijkstra_naive(", "def pairs_naive(", "G0 = yer_ara(", "random.Random(")  # kurulum, test, analiz
 parts = [c.source for c in nb.cells if c.cell_type == "code" and not any(k in c.source for k in skip)]
 import os
 ad = os.path.basename(src)
